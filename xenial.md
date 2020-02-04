@@ -7,11 +7,6 @@ Build Log: https://github.com/Tiryoh/docker_ubuntu/actions?query=workflow%3A%22B
 ## [`xenial-core`](https://github.com/Tiryoh/docker_ubuntu/blob/master/ubuntu/xenial/core/Dockerfile)
 
 <!-- add xenial-core msg after this line -->
-* ``
-    * uploaded on 2020-02-04T15:00+00:00
-        * https://github.com/Tiryoh/docker_ubuntu/commit/fd6ba81c78df257c7ab3fcdd93a2fc87e001e6f4/checks
-    * snapshot
-        * [`xenial-core-20200204T1500`](https://hub.docker.com/layers/tiryoh/ubuntu/xenial-core-20200204T1500/images/)
 * `88996f5165f5`
     * uploaded on 2020-02-04T15:44+09:00
         * https://github.com/Tiryoh/docker_ubuntu/runs/424761753
@@ -30,11 +25,6 @@ Build Log: https://github.com/Tiryoh/docker_ubuntu/actions?query=workflow%3A%22B
 ## [`xenial-dev`](https://github.com/Tiryoh/docker_ubuntu/blob/master/ubuntu/xenial/devel/Dockerfile)
 
 <!-- add xenial-devel msg after this line -->
-* ``
-    * uploaded on 2020-02-04T15:01+00:00
-        * https://github.com/Tiryoh/docker_ubuntu/commit/fd6ba81c78df257c7ab3fcdd93a2fc87e001e6f4/checks
-    * snapshot
-        * [`xenial-devel-20200204T1500`](https://hub.docker.com/layers/tiryoh/ubuntu/xenial-devel-20200204T1500/images/)
 * `171e2d914d23`
     * uploaded on 2020-02-04T15:44+09:00
         * https://github.com/Tiryoh/docker_ubuntu/runs/424761777
