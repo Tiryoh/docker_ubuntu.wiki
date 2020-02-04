@@ -4,7 +4,7 @@ Docker Hub: https://hub.docker.com/r/tiryoh/ubuntu/tags?page=1&name=xenial
 
 Build Log: https://github.com/Tiryoh/docker_ubuntu/actions?query=workflow%3A%22Build+and+Push+Docker+Image%22
 
-## [`xenial-core`]()
+## [`xenial-core`](https://github.com/Tiryoh/docker_ubuntu/blob/master/ubuntu/xenial/core/Dockerfile)
 
 <!-- add xenial-core msg after this line -->
 * `88996f5165f5`
@@ -13,7 +13,7 @@ Build Log: https://github.com/Tiryoh/docker_ubuntu/actions?query=workflow%3A%22B
     * snapshot
         * [`xenial-core-20200204T0643`](https://hub.docker.com/layers/tiryoh/ubuntu/xenial-core-20200204T0643/images/sha256-88996f5165f56ee3a4cbd3ac31bd4932b6d1eecfe47244a187f771e06ff75886)
 
-## [`xenial`]()
+## [`xenial`](https://github.com/Tiryoh/docker_ubuntu/blob/master/ubuntu/xenial/base/Dockerfile)
 
 <!-- add xenial-base msg after this line -->
 * `157cbfa53311`
@@ -22,7 +22,7 @@ Build Log: https://github.com/Tiryoh/docker_ubuntu/actions?query=workflow%3A%22B
     * snapshot
         * [`xenial-base-20200204T0643`](https://hub.docker.com/layers/tiryoh/ubuntu/xenial-base-20200204T0643/images/sha256-157cbfa53311cba8c181adf66a36e3bdbd9fe5420092c66affa3914fa1c49f06)
 
-## [`xenial-dev`]()
+## [`xenial-dev`](https://github.com/Tiryoh/docker_ubuntu/blob/master/ubuntu/xenial/devel/Dockerfile)
 
 <!-- add xenial-devel msg after this line -->
 * `171e2d914d23`
