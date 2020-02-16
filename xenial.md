@@ -31,6 +31,11 @@ Build Log: https://github.com/Tiryoh/docker_ubuntu/actions?query=workflow%3A%22B
 ## [`xenial`](https://github.com/Tiryoh/docker_ubuntu/blob/master/ubuntu/xenial/base/Dockerfile)
 
 <!-- add xenial-base msg after this line -->
+* `c3bbe24be618`
+    * uploaded on 2020-02-16T02:05+00:00
+        * https://github.com/Tiryoh/docker_ubuntu/actions/runs/40037545
+    * snapshot
+        * [`xenial-base-20200216T0204`](https://hub.docker.com/layers/tiryoh/ubuntu/xenial-base-20200216T0204/images/sha256-c3bbe24be61854970f7cfb65a47afe519c2cd0c05179f7547f4659946219ac6d)
 * `90a2e8e8bad2`
     * uploaded on 2020-02-09T02:06+00:00
         * https://github.com/Tiryoh/docker_ubuntu/actions/runs/36403809
