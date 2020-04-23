@@ -7,3 +7,4 @@ Docker Hub: https://hub.docker.com/r/tiryoh/ubuntu/
 * ~~[Trusty](trusty)~~ deprecated
 * [Xenial](xenial)
 * [Bionic](bionic)
+* [Focal](focal)
