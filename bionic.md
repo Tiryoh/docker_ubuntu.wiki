@@ -7,6 +7,11 @@ Build Log: https://github.com/Tiryoh/docker_ubuntu/actions?query=workflow%3A%22B
 ## [`bionic-core`](https://github.com/Tiryoh/docker_ubuntu/blob/master/ubuntu/bionic/core/Dockerfile)
 
 <!-- add bionic-core msg after this line -->
+* `a8cbad450a0e`
+    * uploaded on 2020-06-14T02:09+00:00
+        * https://github.com/Tiryoh/docker_ubuntu/actions/runs/134687522
+    * snapshot
+        * [`bionic-core-20200614T0209`](https://hub.docker.com/layers/tiryoh/ubuntu/bionic-core-20200614T0209/images/sha256-a8cbad450a0e810e4b0d8bb3b86c7b79ce38b4ae04ca09f0809e832b2857893b)
 * `c6bccc7ceec6`
     * uploaded on 2020-06-07T02:09+00:00
         * https://github.com/Tiryoh/docker_ubuntu/actions/runs/127327251
