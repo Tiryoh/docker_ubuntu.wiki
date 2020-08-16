@@ -101,6 +101,11 @@ Build Log: https://github.com/Tiryoh/docker_ubuntu/actions?query=workflow%3A%22B
 ## [`focal`](https://github.com/Tiryoh/docker_ubuntu/blob/master/ubuntu/focal/base/Dockerfile)
 
 <!-- add focal-base msg after this line -->
+* `e47ceb91f7df`
+    * uploaded on 2020-08-16T02:17+00:00
+        * https://github.com/Tiryoh/docker_ubuntu/actions/runs/210377561
+    * snapshot
+        * [`focal-base-20200816T0217`](https://hub.docker.com/layers/tiryoh/ubuntu/focal-base-20200816T0217/images/sha256-e47ceb91f7df9896d8c97b0e3743e41b1f86a0418beab08dcd7e7a043df10f88)
 * `d24f39cbe54a`
     * uploaded on 2020-08-09T02:20+00:00
         * https://github.com/Tiryoh/docker_ubuntu/actions/runs/200911643
