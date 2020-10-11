@@ -7,6 +7,11 @@ Build Log: https://github.com/Tiryoh/docker_ubuntu/actions?query=workflow%3A%22B
 ## [`xenial-core`](https://github.com/Tiryoh/docker_ubuntu/blob/master/ubuntu/xenial/core/Dockerfile)
 
 <!-- add xenial-core msg after this line -->
+* `c345c198827a`
+    * uploaded on 2020-10-11T02:04+00:00
+        * https://github.com/Tiryoh/docker_ubuntu/actions/runs/299907881
+    * snapshot
+        * [`xenial-core-20201011T0203`](https://hub.docker.com/layers/tiryoh/ubuntu/xenial-core-20201011T0203/images/sha256-c345c198827a11cd74b1f3f22495a78a5373d740923528c834b5a84e177731df)
 * `9d1d66efc3e4`
     * uploaded on 2020-10-04T02:04+00:00
         * https://github.com/Tiryoh/docker_ubuntu/actions/runs/287287226
