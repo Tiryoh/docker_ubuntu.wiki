@@ -640,6 +640,11 @@ Build Log: https://github.com/Tiryoh/docker_ubuntu/actions?query=workflow%3A%22B
 ## [`bionic-dev`](https://github.com/Tiryoh/docker_ubuntu/blob/master/ubuntu/bionic/devel/Dockerfile)
 
 <!-- add bionic-devel msg after this line -->
+* `417aaede9e3b`
+    * uploaded on 2021-03-28T02:32+00:00
+        * https://github.com/Tiryoh/docker_ubuntu/actions/runs/694111973
+    * snapshot
+        * [`bionic-devel-20210328T0231`](https://hub.docker.com/layers/tiryoh/ubuntu/bionic-devel-20210328T0231/images/sha256-417aaede9e3b5ba045aa2a0427698dcebe85977ed8a20bc2f2ab0b7c605c0273)
 * `5ea1ea0dac9e`
     * uploaded on 2021-03-21T02:40+00:00
         * https://github.com/Tiryoh/docker_ubuntu/actions/runs/672148542
